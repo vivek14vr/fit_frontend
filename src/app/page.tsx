@@ -139,7 +139,7 @@ export default function Home() {
           <div className={s.heroMedia} data-hero-media>
             <Image className={s.heroPortraitImage} src="/deepti.webp" alt="Deepti Sherawat, nutritionist" fill loading="eager" fetchPriority="high" sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 900px) calc(100vw - 64px), 52vw" />
             <div className={s.heroPortraitShade} aria-hidden="true" />
-            <p className={s.heroPortraitCaption}><span>DEEPTI SHERAWAT</span>Based in India · Consulting worldwide online</p>
+            <p className={s.heroPortraitCaption}><span>Deepti Sherawat</span>Therapeutic Nutritionist &amp; lifestyle coach</p>
           </div>
         </section>
 
