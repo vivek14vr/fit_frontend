@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import "./marketing-motion.css";
-import EntryLoader from "./components/entry-loader";
-import LeadQuizGate from "./components/lead-quiz-gate";
+import MaintenancePage from "./maintenance/page";
 
 export const metadata: Metadata = {
-  title: "Deepti Sherawat | Ayurvedic & Functional Nutrition",
+  title: "Temporarily under maintenance | Deepti Sherawat",
   description:
-    "Private, nutritionist-led programmes rooted in Ayurveda and informed by modern nutrition science.",
+    "The Deepti Sherawat website is temporarily under maintenance.",
   icons: {
     icon: "/deepa-chakra-small.svg",
     shortcut: "/deepa-chakra-small.svg",
@@ -15,13 +13,13 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout() {
   return (
     <html lang="en" data-scroll-behavior="smooth">
       <body>
-        <EntryLoader />
-        {children}
-        <LeadQuizGate />
+        <MaintenancePage />
+        {/* Existing routes are intentionally disabled during maintenance. */}
+        {/* {children} */}
       </body>
     </html>
   );
